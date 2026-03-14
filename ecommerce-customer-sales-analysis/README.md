@@ -114,8 +114,8 @@ ecommerce-customer-sales-analysis
 
 ## Author
 
-Meriem el Abdallaoui  
-Data Analyst Consultant 
+M. el Abdallaoui  
+Data Analyst 
 
-GitHub: https://github.com/yourusername  
+GitHub: https://github.com/maryamela-ux
 LinkedIn:https://www.linkedin.com/in/meriem-el-abdallaoui-6398a4314/
